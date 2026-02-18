@@ -1,5 +1,7 @@
 # Travel AI Pro - Premium Tourism Frontend
 
+**Live Website**: [https://travel-ai-pro.onrender.com](https://travel-ai-pro.onrender.com)
+
 The official Next.js 15 frontend for the Travel AI Pro platform. Featuring a glassmorphic design, fluid animations, and a seamless admin dashboard.
 
 ---
@@ -39,14 +41,14 @@ npm install
 ### 3. Environment Configuration
 Create a `.env.local` file:
 ```env
-NEXT_PUBLIC_API_URL=http://localhost:5000
+NEXT_PUBLIC_API_URL=https://travel-ai-pro-backend.onrender.com
 ```
 
 ### 4. Run Development Server
 ```bash
 npm run dev
 ```
-The application will be live at `http://localhost:3000`
+The application will be live at `http://localhost:3000` (Local) or `https://travel-ai-pro.onrender.com` (Production)
 
 ---
 
