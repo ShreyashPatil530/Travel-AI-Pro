@@ -4,6 +4,7 @@ const nextConfig = {
         domains: ['localhost', 'images.unsplash.com', 'localhost:5000', 'travel-ai-pro-backend.onrender.com'],
         unoptimized: true,
     },
+    output: 'export',
     async rewrites() {
         return [
             {
