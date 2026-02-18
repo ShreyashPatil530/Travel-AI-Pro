@@ -5,14 +5,6 @@ const nextConfig = {
         unoptimized: true,
     },
     output: 'export',
-    async rewrites() {
-        return [
-            {
-                source: '/api/:path*',
-                destination: 'https://travel-ai-pro-backend.onrender.com/api/:path*',
-            },
-        ]
-    },
 }
 
 module.exports = nextConfig
